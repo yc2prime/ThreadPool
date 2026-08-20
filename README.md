@@ -1,3 +1,5 @@
+
+
 # ThreadPool
 A C++11 thread pool implementation base on [Boost.Asio](http://www.boost.org/doc/libs/1_61_0/doc/html/boost_asio.html)
 
@@ -55,3 +57,5 @@ int main()
     return 0;
 }
 ```
+
+The default pool size is 1.
